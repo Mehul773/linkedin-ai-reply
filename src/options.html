@@ -1,0 +1,27 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>LinkedIn AI Reply — Settings</title>
+<style>
+  body{font:15px/1.5 system-ui,sans-serif;max-width:440px;margin:32px auto;padding:0 16px;color:#1d2226}
+  h1{font-size:18px} label{display:block;font-weight:600;margin:16px 0 6px}
+  input,select{width:100%;box-sizing:border-box;padding:9px;border:1px solid #c3c9cf;border-radius:8px;font:15px system-ui}
+  button{margin-top:16px;background:#0a66c2;color:#fff;border:0;border-radius:999px;padding:10px 18px;font:600 14px system-ui;cursor:pointer}
+  #status{margin-top:12px;font-size:13px} a{color:#0a66c2}
+</style></head>
+<body>
+  <h1>✨ LinkedIn AI Reply — Settings</h1>
+  <label for="key">Gemini API key</label>
+  <input id="key" type="password" placeholder="AIza…" autocomplete="off">
+  <div style="font-size:12px;margin-top:6px">Get a free key at
+    <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a>.
+    Stored only in this browser.</div>
+  <label for="intent">Default intent</label>
+  <select id="intent">
+    <option value="auto">Auto</option><option value="insightful">Insightful</option>
+    <option value="agree_expand">Agree &amp; Expand</option>
+    <option value="congratulate">Congratulate</option><option value="ask_question">Ask Question</option>
+  </select>
+  <button id="save">Save</button>
+  <button id="testkey" style="background:#eaf3fb;color:#0a66c2">Test key</button>
+  <div id="status"></div>
+  <script type="module" src="options.js"></script>
+</body></html>
